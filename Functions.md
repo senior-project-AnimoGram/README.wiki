@@ -1,3 +1,14 @@
+## Frontend(SNS)
+![image](https://github.com/senior-project-AnimoGram/README/assets/98259281/82338e88-3135-428f-8475-9285802ea399)
++ Splash Screen
++ Sign Up Screen
++ LogIn Screen
+
+![image](https://github.com/senior-project-AnimoGram/README/assets/98259281/d71b0545-58d1-4da6-a758-f27d36d3ee93)
++ Circular images to sort by breeds of dogs.
++ Toggle button to select recommend posts or following posts.
++ 'Add Image' screen to start camera and apply the filter.
+
 ## Breed Detection
 
 ## Emotion Detection
