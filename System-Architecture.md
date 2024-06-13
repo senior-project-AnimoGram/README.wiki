@@ -56,7 +56,8 @@
 
 
 ## ERD
-
+![erd](https://github.com/senior-project-AnimoGram/README/blob/main/animogram_ERD.png)
 
 
 ## Architecture
+![architecture](https://github.com/senior-project-AnimoGram/README/blob/main/animogram_architecture.jpg)
