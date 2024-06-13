@@ -11,11 +11,13 @@
 
 
 ## Camera
+### Breed Detection & Emotion Detection
 ![image](https://github.com/senior-project-AnimoGram/README/assets/98259281/906982e1-282c-4f8f-b7ce-ff41765dd990)
++ Classify the dog's emotion into four labels: angry, happy, relaxed, and sad.
++ Recommend Button recommends filters similar to the dog's emotions.
+
+### Decorating the Picture
+![image](https://github.com/senior-project-AnimoGram/README/assets/98259281/d520de35-8dd8-4af5-bf31-6fe8ba5d4d19)
 
 
-### Breed Detection
-
-### Emotion Detection
-
-### Emotion Statisitics
+### Emotion Statistics
