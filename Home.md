@@ -1,4 +1,4 @@
-# Dog's Breed & Emotion Detection, Emotion History Statics
+# Dog's Breed & Emotion Detection, Emotion Statistics
 
 ## Graduation Project
 video link : 
