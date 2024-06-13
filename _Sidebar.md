@@ -3,9 +3,12 @@
 2. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/Functions">App Description</a>
 3. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/System-Architecture">System Architecture</a>
 
-## Model
+## AI Model
 1. Breed Detection Model
 2. Emotion Detection Model
+
+## Open Source
+1. Dog Face Recognition
 
 ## Guide & API
 1. Starting Guide
