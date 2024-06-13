@@ -1,5 +1,5 @@
 ## For dog's better life, Animogram
-1. Introdcution
+1. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/Introduction">Introduction</a>
 2. Functions Description
 3. System Architecture
 
