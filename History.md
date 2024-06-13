@@ -4,6 +4,8 @@
 
 **Youtube:** https://www.youtube.com/watch?v=_PFNDljcIFE
 
+**Notion:** https://www.notion.so/3-6134298cee54408ab6e59d4a93e6241e
+
 
 ## Graduation Project 2  (2023 3-2)
 
