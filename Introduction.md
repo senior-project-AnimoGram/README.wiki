@@ -1,2 +1,0 @@
-About our app
-Motivation
