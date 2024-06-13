@@ -5,7 +5,7 @@
 
 ## AI Model
 1. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/AI-Model#breed-detection-model">Breed Detection Model</a>
-2. Emotion Detection Model
+2. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/AI-Model#emotion-detection-model>Emotion Detection Model</a>
 
 ## Open Source
 1. Dog Face Recognition
