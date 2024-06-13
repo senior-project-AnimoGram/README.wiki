@@ -54,3 +54,47 @@
 
 + Both driving the wrong prediction
  + ![image](https://github.com/senior-project-AnimoGram/README/assets/98259281/0efefaca-84bd-4e6b-9675-8e71153695df)
+
+
+
+
+## Emotion Detection Model
+![image](https://github.com/senior-project-AnimoGram/README/assets/98259281/a3689437-8096-452b-afc1-0cc023a616f0)
+
+
++ **Dataset :** <https://www.kaggle.com/datasets/devzohaib/dog-emotions-prediction>
+  + 15900 images with 4 categories of emotion
+    ![image](https://github.com/senior-project-AnimoGram/README/assets/98259281/302a17f6-7b5c-4a88-9a7c-17a048d1c4be)
+
+
++ **Base Model : VGG16**
+  + Using 3x3 filter
+  ![image](https://github.com/senior-project-AnimoGram/README/assets/98259281/7a1184f3-a57f-4222-8941-3a0213432eec)
+
++ **Model Training**
+  + **Data Loading :** 
+
+     Load image data from dataset_path
+  + **Pretrained Model Loading(VGG16) :** 
+
+     By using tf.keras.applications.vgg16 function
+  + **Model Composition :** 
+
+     Define VGG16 as Sequential model, Add Flatten() layer and Dense() layer
+  + **Model Training :** 
+
+     The model is compiled with a 'sparse_categorical_crossentropy' loss function and the 'adam' optimizer.
+  + **Save results :** 
+
+     training history of the model is stored in the ‘hist’ variable
+
++ **Performance Evaluation**
+  + The training loss decreases sharply in the initial epochs and then gradually stabilizes.
+  + The validation loss shows similar trends to the training loss overall.
+
+
+  + Training accuracy steadily increases, reaching approximately 75%.
+  + Verification accuracy is not improving significantly at around 50%.
+
+    
+![image](https://github.com/senior-project-AnimoGram/README/assets/98259281/bd361410-d0d6-4436-b863-afd9bfac1d22)
