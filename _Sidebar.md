@@ -15,5 +15,6 @@
 2. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/API">API Documentation</a>
 
 ## Marketing
-<a href = "">Marketing</a>
+<a href = "https://github.com/senior-project-AnimoGram/README/wiki/Marketing">Marketing</a>
 ## History
+<a href = "https://github.com/senior-project-AnimoGram/README/wiki/History">History</a>
