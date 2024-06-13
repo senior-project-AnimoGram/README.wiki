@@ -11,7 +11,7 @@
 1. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/Open-Source">Dog Face Recognition</a>
 
 ## Guide & API
-1. Starting Guide
+1. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/Starting-Guide">Starting Guide</a>
 2. API Documentation
 
 ## Marketing
