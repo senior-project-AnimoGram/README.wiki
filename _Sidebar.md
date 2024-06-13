@@ -8,7 +8,7 @@
 2. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/AI-Model#emotion-detection-model">Emotion Detection Model</a>
 
 ## Open Source
-1. Dog Face Recognition
+1. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/Open-Source">Dog Face Recognition</a>
 
 ## Guide & API
 1. Starting Guide
