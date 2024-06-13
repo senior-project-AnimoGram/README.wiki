@@ -4,7 +4,7 @@
 3. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/System-Architecture">System Architecture</a>
 
 ## AI Model
-1. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/AI-Model-%E2%80%90-breed">Breed Detection Model</a>
+1. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/AI-Model#breed-detection-model">Breed Detection Model</a>
 2. Emotion Detection Model
 
 ## Open Source
