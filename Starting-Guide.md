@@ -5,7 +5,7 @@ Before you begin, ensure you have met the following requirements:
 
 + **Flutter SDK**:
 
-  Ensure you have Flutter installed on your machine. You can download it from the Flutter official website.
+  Ensure you have Flutter installed on your machine. You can download it from the [Flutter official website](https://flutter.dev/learn).
 + **Dart SDK**:
 
   Dart SDK is included with Flutter. Ensure you are using a version compatible with the Flutter SDK specified in this project (**'>=2.19.2 <3.0.0'**).
@@ -68,4 +68,4 @@ If you encounter any issues during the setup or run process, consider the follow
 + Verify that all dependencies are correctly installed by running **'flutter pub get'**.
 + Ensure your Flutter environment is correctly set up by running **'flutter doctor'** and resolving any issues reported.
   
-For additional help and support, refer to the official Flutter documentation or raise an issue in the repository.
+For additional help and support, refer to the [official Flutter documentation](https://docs.flutter.dev/) or raise an issue in the repository.
