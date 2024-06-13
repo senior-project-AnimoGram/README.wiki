@@ -1,5 +1,5 @@
-## Introdcution
-1. Motivation
+## For dog's better life, Animogram
+1. Introdcution
 2. Functions Description
 3. System Architecture
 
