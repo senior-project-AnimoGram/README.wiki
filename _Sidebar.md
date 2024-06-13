@@ -12,8 +12,8 @@
 
 ## Guide & API
 1. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/Starting-Guide">Starting Guide</a>
-2. API Documentation
+2. <a href = "https://github.com/senior-project-AnimoGram/README/wiki/API">API Documentation</a>
 
 ## Marketing
-
+<a href = "">Marketing</a>
 ## History
