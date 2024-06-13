@@ -1,6 +1,6 @@
 ## Technology Used
-1. Classify emotions and breeds by image : <link>
-2. Applying stickers to images : use Open Source <link>
+1. Classify emotions and breeds by image : [Wiki page](https://github.com/senior-project-AnimoGram/README/wiki/AI-Model)
+2. Applying stickers to images : Open Source [Wiki page](https://github.com/senior-project-AnimoGram/README/wiki/Open-Source)
 
 
 ## Development Tools & Framework
@@ -46,7 +46,9 @@
 ---
 
 ### Data set
-+ **Kaggle:**: <link>
++ **Kaggle:**
+  + Dog breed detection : https://www.kaggle.com/datasets/mohamedchahed/dog-breeds
+  + Dog emotion detection : https://www.kaggle.com/datasets/devzohaib/dog-emotions-prediction
 
 
 ### Others
