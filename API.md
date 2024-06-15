@@ -41,15 +41,6 @@ Parameters: userId
 
 Description: 사용자의 정보와 사용자가 등록한 펫 정보를 MySQL 데이터베이스에서 가져와 반환합니다.
 
-주소 가져오기 (Get Address)
-
-URL: /getAddress
-
-Method: GET
-
-Description: MySQL 데이터베이스에서 모든 글의 주소와 감정을 가져와 반환합니다.
-
-
 스티커 추가 (Put Sticker)
 
 URL: /putsticker
