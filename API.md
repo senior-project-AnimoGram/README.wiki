@@ -41,6 +41,16 @@ Parameters: userId
 
 Description: 사용자의 정보와 사용자가 등록한 펫 정보를 MySQL 데이터베이스에서 가져와 반환합니다.
 
+Predict Image (이미지 예측)
+
+URL: /predictimage
+
+Method: POST
+
+Parameters: image (Multipart form data)
+
+Description: 사용자가 업로드한 이미지를 기반으로 품종 및 감정을 예측합니다. Python 스크립트를 실행하여 결과를 얻고, 해당 결과를 JSON 형식으로 반환합니다. 이미지는 처리가 완료된 후 삭제됩니다.
+
 스티커 추가 (Put Sticker)
 
 URL: /putsticker
