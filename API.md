@@ -42,7 +42,7 @@ Parameters: userId
 Description: 사용자의 정보와 사용자가 등록한 펫 정보를 MySQL 데이터베이스에서 가져와 반환합니다.
 
 
-* Predict Image (이미지 예측)
+* 이미지 예측 (Predict Image)
 
 URL: /predictimage
 
