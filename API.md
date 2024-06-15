@@ -41,27 +41,6 @@ Parameters: userId
 
 Description: 사용자의 정보와 사용자가 등록한 펫 정보를 MySQL 데이터베이스에서 가져와 반환합니다.
 
-
-글 추가 (Add Post)
-
-URL: /addpost
-
-Method: POST
-
-Parameters: title, content, userId, address, image (Multipart form data)
-
-Description: 사용자가 업로드한 이미지와 함께 글을 추가합니다. 주소와 이미지를 MySQL 데이터베이스에 저장합니다.
-
-
-글 목록 가져오기 (Fetch Posts)
-
-URL: /fetchposts
-
-Method: GET
-
-Description: MySQL 데이터베이스에서 모든 글을 최신순으로 가져와 반환합니다.
-
-
 주소 가져오기 (Get Address)
 
 URL: /getAddress
@@ -141,3 +120,142 @@ Method: DELETE
 Parameters: commentId (Path Variable)
 
 Description: 특정 댓글을 삭제합니다. JWT 토큰을 확인하고, 댓글을 삭제합니다.
+
+모든 게시글 불러오기 (Get All Posts)
+
+URL: /post/all-posts
+
+Method: GET
+
+Parameters:
+
+Description: 모든 게시글을 불러옵니다. JWT 토큰을 확인합니다.
+
+게시글 ID로 게시글 조회 (Get Post by Post ID)
+
+URL: /post/{postId}
+
+Method: GET
+
+Parameters: postId (Path Variable)
+
+Description: 특정 게시글 ID로 게시글을 조회합니다. JWT 토큰을 확인합니다.
+
+회원이 작성한 모든 게시글 불러오기 (Get All Posts by User ID)
+
+URL: /post/user/{requestedUserId}
+
+Method: GET
+
+Parameters: requestedUserId (Path Variable)
+
+Description: 특정 사용자가 작성한 모든 게시글을 불러옵니다. JWT 토큰을 확인합니다.
+
+해쉬태그로 게시글 조회수 순서로 불러오기 (Get Posts by Hashtag Sorted by Views)
+
+URL: /post/hashtag/{hashtag}
+
+Method: GET
+
+Parameters: hashtag (Path Variable)
+
+Description: 해쉬태그로 조회수 많은 순서로 게시글을 불러옵니다. JWT 토큰을 확인합니다.
+
+제목으로 게시글 조회수 순서로 불러오기 (Get Posts by Title Containing Sorted by Views)
+
+URL: /post/title/{title}
+
+Method: GET
+
+Parameters: title (Path Variable)
+
+Description: 제목으로 조회수 많은 순서로 게시글을 불러옵니다. JWT 토큰을 확인합니다.
+
+회원이 좋아요한 게시글 불러오기 (Get All Posts Liked by User)
+
+URL: /post/like-posts
+
+Method: GET
+
+Parameters:
+
+Description: 회원이 좋아요한 게시글을 불러옵니다. JWT 토큰을 확인합니다.
+
+게시글 좋아요 증가 (Increase Post Likes)
+
+URL: /post/likes/increase/{postId}
+
+Method: GET
+
+Parameters: postId (Path Variable)
+
+Description: 게시글 좋아요 수를 하나 증가시킵니다. JWT 토큰을 확인합니다.
+
+게시글 좋아요 감소 (Decrease Post Likes)
+
+URL: /post/likes/decrease/{postId}
+
+Method: DELETE
+
+Parameters: postId (Path Variable)
+
+Description: 게시글 좋아요 수를 하나 감소시킵니다. JWT 토큰을 확인합니다.
+
+게시글 작성 (Create Post)
+
+URL: /post/create-post
+
+Method: POST
+
+Parameters: PostRequestDto (Request Body)
+Description: 새로운 게시글을 작성합니다. JWT 토큰을 확인하고, 필요한 정보(제목, 내용, 해쉬태그, 공개여부, 썸네일 이미지 주소, 회원 ID, 댓글 허용여부, 시리즈 ID)를 받아 저장합니다.
+
+게시글 수정 (Update Post)
+
+URL: /post/update-post/{postId}
+
+Method: PUT
+
+Parameters: postId (Path Variable), PostUpdateDto (Request Body)
+
+Description: 기존 게시글을 수정합니다. JWT 토큰을 확인하고, 필요한 정보(제목, 내용, 해쉬태그, 공개여부, 썸네일, 시리즈 ID)를 받아 업데이트합니다.
+
+게시글 삭제 (Delete Post)
+
+URL: /post/delete-post/{postId}
+
+Method: DELETE
+
+Parameters: postId (Path Variable)
+
+Description: 특정 게시글을 삭제합니다. JWT 토큰을 확인합니다.
+
+S3 파일 업로드 (S3 File Upload)
+
+URL: /post/s3/upload/{postId}
+
+Method: POST
+
+Parameters: image (Multipart File), postId (Path Variable)
+
+Description: S3에 파일을 업로드하고, S3 저장 경로를 반환합니다. JWT 토큰을 확인합니다.
+
+S3 파일 삭제 (S3 File Delete)
+
+URL: /post/s3/delete/{postId}
+
+Method: DELETE
+
+Parameters: path (Request Param), postId (Path Variable)
+
+Description: S3에 저장된 파일을 삭제합니다. JWT 토큰을 확인합니다.
+
+게시글의 모든 이미지 주소 불러오기 (Get All Images from Post)
+
+URL: /post/images/{postId}
+
+Method: GET
+
+Parameters: postId (Path Variable)
+
+Description: 해당 게시글에 대한 모든 이미지 주소를 불러옵니다. JWT 토큰을 확인합니다.
