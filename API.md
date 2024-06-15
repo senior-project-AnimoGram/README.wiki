@@ -80,3 +80,64 @@ Method: POST
 Parameters: selectedFilterIndex, image
 
 Description: 사용자가 업로드한 이미지에 선택한 필터를 적용하고, 결과 이미지를 반환합니다.
+
+
+모든 댓글 조회 (Get All Comments)
+
+URL: /post/comment/all-comments
+
+Method: GET
+
+Parameters:
+
+Description: 모든 댓글을 조회합니다. JWT 토큰을 확인합니다.
+
+특정 게시글의 모든 댓글 조회 (Get Comments by Post ID)
+
+URL: /post/comment/post/{postId}/comments
+
+Method: GET
+
+Parameters: postId (Path Variable)
+
+Description: 특정 게시글에 대한 모든 댓글을 조회합니다. JWT 토큰을 확인합니다.
+
+특정 사용자가 작성한 모든 댓글 조회 (Get Comments by User ID)
+
+URL: /post/comment/user/{userId}/comments
+
+Method: GET
+
+Parameters: userId (Path Variable)
+
+Description: 특정 사용자가 작성한 모든 댓글을 조회합니다. JWT 토큰을 확인합니다.
+
+댓글 작성 (Create Comment)
+
+URL: /post/comment/create/{postId}
+
+Method: POST
+
+Parameters: postId (Path Variable)
+
+Description: 특정 게시글에 대한 댓글을 작성합니다. JWT 토큰을 확인하고, 작성한 댓글을 저장합니다.
+
+댓글 수정 (Update Comment)
+
+URL: /post/comment/update/{commentId}
+
+Method: POST
+
+Parameters: commentId (Path Variable)
+
+Description: 특정 댓글을 수정합니다. JWT 토큰을 확인하고, 댓글을 업데이트합니다.
+
+댓글 삭제 (Delete Comment)
+
+URL: /post/comment/{commentId}/delete
+
+Method: DELETE
+
+Parameters: commentId (Path Variable)
+
+Description: 특정 댓글을 삭제합니다. JWT 토큰을 확인하고, 댓글을 삭제합니다.
